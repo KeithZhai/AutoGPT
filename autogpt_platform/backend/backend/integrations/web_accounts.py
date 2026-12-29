@@ -27,6 +27,7 @@ WAYS_TO_THE_WEB = frozenset(
         "screenshotone",
         "stagehand",
         "tavily",
+        "tinyfish",
         "treg",
         "webshare_proxy",
         "mcp_1inch",
